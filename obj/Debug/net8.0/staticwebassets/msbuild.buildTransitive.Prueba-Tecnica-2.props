@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/Prueba-Tecnica-2.props" />
+</Project>
